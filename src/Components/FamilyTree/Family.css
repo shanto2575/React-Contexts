@@ -1,0 +1,11 @@
+.flex {
+    display: flex;
+    gap: 10px;
+}
+
+.border {
+    border: 2px solid purple;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
